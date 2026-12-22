@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eef3f9"/>
+      <stop offset="1" stop-color="#e2ebf5"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="640" height="300" rx="18"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="640" height="300" fill="url(#bg)"/>
+
+    <!-- left: source paper -->
+    <rect x="40" y="46" width="196" height="208" rx="10" fill="#ffffff" stroke="#c9d6e6" stroke-width="2"/>
+    <rect x="58" y="64" width="120" height="9" rx="4.5" fill="#7b8fa8"/>
+    <rect x="58" y="82" width="152" height="6" rx="3" fill="#c2cedd"/>
+    <rect x="58" y="96" width="140" height="6" rx="3" fill="#c2cedd"/>
+    <rect x="58" y="110" width="152" height="6" rx="3" fill="#c2cedd"/>
+    <!-- a figure panel inside the paper -->
+    <rect x="58" y="130" width="152" height="66" rx="6" fill="#f2f6fb" stroke="#b7c8dc" stroke-width="1.5"/>
+    <rect x="66" y="164" width="12" height="26" rx="2" fill="#6f9ed0"/>
+    <rect x="84" y="150" width="12" height="40" rx="2" fill="#6f9ed0"/>
+    <rect x="102" y="172" width="12" height="18" rx="2" fill="#6f9ed0"/>
+    <rect x="120" y="142" width="12" height="48" rx="2" fill="#6f9ed0"/>
+    <circle cx="176" cy="152" r="10" fill="#f0b455"/>
+    <path d="M148 190 L162 166 L176 182 L190 160 L204 190 Z" fill="#a9c4e2"/>
+    <rect x="58" y="206" width="152" height="6" rx="3" fill="#c2cedd"/>
+    <rect x="58" y="220" width="112" height="6" rx="3" fill="#c2cedd"/>
+
+    <!-- arrow with a figure badge -->
+    <path d="M246 150 H314" fill="none" stroke="#8ba3be" stroke-width="3" stroke-linecap="round"/>
+    <path d="M306 143 L316 150 L306 157" fill="none" stroke="#8ba3be" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="258" y="106" width="46" height="34" rx="7" fill="#ffffff" stroke="#8ba3be" stroke-width="2"/>
+    <rect x="266" y="120" width="6" height="12" rx="1.5" fill="#6f9ed0"/>
+    <rect x="276" y="114" width="6" height="18" rx="1.5" fill="#6f9ed0"/>
+    <rect x="286" y="122" width="6" height="10" rx="1.5" fill="#6f9ed0"/>
+
+    <!-- right: the note -->
+    <rect x="330" y="40" width="272" height="220" rx="12" fill="#ffffff" stroke="#c9d6e6" stroke-width="2"/>
+    <!-- section headings, numbered -->
+    <rect x="348" y="58" width="16" height="16" rx="8" fill="#247bbf"/>
+    <rect x="372" y="62" width="96" height="9" rx="4.5" fill="#5d7996"/>
+    <rect x="348" y="84" width="236" height="6" rx="3" fill="#d3dde9"/>
+    <rect x="348" y="96" width="212" height="6" rx="3" fill="#d3dde9"/>
+    <rect x="348" y="108" width="228" height="6" rx="3" fill="#d3dde9"/>
+    <!-- embedded figure inside the note -->
+    <rect x="348" y="124" width="236" height="62" rx="6" fill="#f2f6fb" stroke="#b7c8dc" stroke-width="1.5"/>
+    <rect x="358" y="156" width="11" height="22" rx="2" fill="#6f9ed0"/>
+    <rect x="375" y="144" width="11" height="34" rx="2" fill="#6f9ed0"/>
+    <rect x="392" y="164" width="11" height="14" rx="2" fill="#6f9ed0"/>
+    <circle cx="470" cy="142" r="9" fill="#f0b455"/>
+    <path d="M430 178 L446 152 L462 168 L478 148 L500 178 Z" fill="#a9c4e2"/>
+    <rect x="516" y="146" width="54" height="30" rx="4" fill="#e7eef7"/>
+    <rect x="348" y="194" width="236" height="6" rx="3" fill="#d3dde9"/>
+    <!-- section headings, second block -->
+    <rect x="348" y="212" width="16" height="16" rx="8" fill="#9db6d2"/>
+    <rect x="372" y="216" width="72" height="9" rx="4.5" fill="#5d7996"/>
+    <rect x="348" y="238" width="206" height="6" rx="3" fill="#d3dde9"/>
+  </g>
+</svg>

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Narrative paper reading",
+    "description": "Adds the narrative-paper-reading skill: a structured 8-12 section Chinese deep-read of one paper, with the paper's own figures embedded at the matching positions of the text.",
+    "detail": "docs/DETAIL.md"
+  }
+}

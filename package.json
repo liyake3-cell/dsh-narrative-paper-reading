@@ -1,0 +1,38 @@
+{
+  "name": "dsh-narrative-paper-reading",
+  "version": "1.0.0",
+  "description": "Registers the narrative-paper-reading skill: a structured, narrative Chinese deep-read of a paper, with the paper's own figures embedded at the matching positions.",
+  "author": "liyake3 <liyake3@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/liyake3-cell/dsh-narrative-paper-reading.git"
+  },
+  "type": "module",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "skill",
+    "paper",
+    "literature",
+    "reading-notes"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "skill",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" }
+  }
+}

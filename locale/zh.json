@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "文献叙事化精读",
+    "description": "提供 narrative-paper-reading 技能：把一篇论文写成 8-12 节的中文深度精读笔记，并在正文对应位置嵌入论文自身的结果图（逐面板描述）。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}
